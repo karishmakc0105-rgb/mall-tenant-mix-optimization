@@ -1,0 +1,7 @@
+zone_id,floor_level,zone_name,zone_tier,total_area_sqft
+Z01,Ground Floor,Central Atrium,Prime,25000
+Z02,Ground Floor,North Promenade,Prime,20000
+Z03,First Floor,Fashion Avenue,Standard,30000
+Z04,First Floor,East Wing,Standard,22000
+Z05,Second Floor,Tech & Lifestyle,Standard,24000
+Z06,Third Floor,Food Court & Multiplex,Destination,28000

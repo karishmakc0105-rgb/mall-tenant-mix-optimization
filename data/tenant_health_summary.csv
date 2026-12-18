@@ -1,0 +1,81 @@
+tenant_id,tenant_name,category,floor_level,zone_name,leased_sqft,lease_end_date,annual_sales,current_annual_yield,sales_per_sqft,total_yield_per_sqft,rent_to_sales_pct,footfall_capture_pct,avg_dwell_mins,lease_health_status
+T065,Samsung Plaza,Electronics,First Floor,Fashion Avenue,791,2028-11-28,133473190.98,9944759.46,168739.81,12572.39,7.45,11.68,14.3,Optimal
+T038,Calvin Klein,Fashion,Ground Floor,Central Atrium,637,2028-01-09,86894961.86,7483965.71,136412.81,11748.77,8.61,11.35,13.6,Optimal
+T035,Tommy Hilfiger,Fashion,Ground Floor,Central Atrium,698,2027-12-13,87723040.94,7642166.46,125677.71,10948.66,8.71,12.33,13.9,Optimal
+T003,H&M,Fashion,Ground Floor,Central Atrium,876,2028-04-13,99803781.25,9057730.88,113931.26,10339.88,9.08,12.88,13.8,Optimal
+T080,Skechers,Fashion,Ground Floor,North Promenade,679,2027-07-31,77694560.81,6943113.65,114424.98,10225.5,8.94,12.37,14.8,Optimal
+T048,Reliance Digital,Electronics,First Floor,East Wing,1169,2027-11-10,119041752.39,9821853.14,101832.12,8401.93,8.25,13.06,15.3,Optimal
+T013,Levis,Fashion,Ground Floor,North Promenade,991,2028-03-03,75910250.0,8050863.0,76599.65,8123.98,10.61,11.56,13.9,Optimal
+T032,Mango,Fashion,Ground Floor,Central Atrium,1223,2027-01-11,88640870.48,9838660.23,72478.23,8044.69,11.1,11.78,13.0,Optimal
+T077,Snitch,Fashion,Ground Floor,Central Atrium,1252,2027-08-17,90080301.01,10047234.06,71949.12,8024.95,11.15,11.57,12.4,Optimal
+T053,Global Desi,Fashion,Ground Floor,North Promenade,1112,2027-04-15,76665377.59,8683186.66,68943.68,7808.62,11.33,11.69,14.2,Optimal
+T063,Apple Imagine,Electronics,Ground Floor,Central Atrium,1216,2027-07-24,86158878.18,9051004.69,70854.34,7443.26,10.51,3.91,15.4,Optimal
+T060,Peter England,Fashion,Ground Floor,Central Atrium,1556,2028-09-13,92259192.36,11174495.54,59292.54,7181.55,12.11,12.19,13.3,Optimal
+T045,Croma,Electronics,Ground Floor,Central Atrium,1520,2028-06-17,84489148.97,10231268.94,55584.97,6731.1,12.11,4.17,12.4,Optimal
+T047,Pepe Jeans,Fashion,Ground Floor,North Promenade,1433,2027-03-01,77143712.32,9632658.74,53833.71,6722.02,12.49,11.21,14.7,Optimal
+T071,Sony Center,Electronics,Ground Floor,North Promenade,1662,2028-12-02,74988265.98,10562271.96,45119.29,6355.16,14.09,4.22,15.2,Optimal
+T067,Bose Audio,Electronics,Ground Floor,North Promenade,1472,2027-10-09,70792573.96,9352450.44,48092.78,6353.57,13.21,4.02,14.9,Optimal
+T070,Rare Rabbit,Fashion,Ground Floor,Central Atrium,1722,2027-02-03,85302145.66,10718072.74,49536.67,6224.2,12.56,11.58,12.7,Optimal
+T074,HP World,Electronics,First Floor,Fashion Avenue,2140,2027-06-23,133669088.25,13104785.3,62462.19,6123.73,9.8,11.05,12.7,Optimal
+T052,AND,Fashion,Ground Floor,North Promenade,1969,2028-04-27,80676688.73,11834489.32,40973.43,6010.41,14.67,12.33,13.7,Optimal
+T010,Uniqlo,Fashion,Ground Floor,Central Atrium,2085,2027-09-18,83739077.48,12079984.65,40162.63,5793.76,14.43,11.77,13.7,Optimal
+T029,Biba,Fashion,Ground Floor,North Promenade,1949,2027-12-24,76696765.01,11033505.9,39351.85,5661.11,14.39,11.99,11.4,Optimal
+T012,FabIndia,Fashion,Ground Floor,North Promenade,2436,2028-06-13,93932145.19,13236248.71,38559.99,5433.6,14.09,13.16,13.2,Optimal
+T041,UCB,Fashion,First Floor,Fashion Avenue,1117,2027-02-15,54642821.95,6012985.32,48919.27,5383.16,11.0,11.89,13.1,Optimal
+T016,Jack & Jones,Fashion,Ground Floor,North Promenade,2085,2027-01-14,72388978.17,10898578.69,34718.93,5227.14,15.06,11.61,14.2,Optimal
+T027,Nandos,F&B,Ground Floor,Central Atrium,846,2028-03-23,19423822.1,4223881.77,22959.6,4992.77,21.75,12.2,30.7,High Churn Risk
+T002,Zara,Fashion,Second Floor,Tech & Lifestyle,730,2027-11-14,31571511.47,3567450.69,43248.65,4886.92,11.3,11.09,14.0,Optimal
+T049,Taco Bell #2,F&B,Ground Floor,Central Atrium,1212,2027-09-30,16302731.7,5551066.54,13451.1,4580.09,34.05,11.53,28.0,High Churn Risk
+T037,Third Wave Coffee #2,F&B,Ground Floor,North Promenade,1656,2028-04-13,17630394.92,7511135.59,10646.37,4535.71,42.6,12.55,29.6,High Churn Risk
+T026,Van Heusen,Fashion,Second Floor,Tech & Lifestyle,984,2028-10-08,36830819.39,4429753.16,37429.69,4501.78,12.03,11.44,15.7,Optimal
+T068,Mufti,Fashion,First Floor,Fashion Avenue,1642,2028-09-12,51502974.53,7385650.47,31366.0,4497.96,14.34,11.46,14.3,Optimal
+T062,Wow Momo #2,F&B,Third Floor,Food Court & Multiplex,634,2027-04-09,14473327.84,2846842.23,22828.59,4490.29,19.67,11.17,32.0,High Churn Risk
+T005,Haldirams,F&B,Ground Floor,Central Atrium,1754,2028-10-17,18928274.79,7744469.98,10791.49,4415.32,40.91,11.78,31.5,High Churn Risk
+T023,W Studio,Fashion,First Floor,East Wing,1283,2028-01-18,43982915.92,5610402.96,34281.31,4372.88,12.76,12.73,14.4,Optimal
+T055,Pizza Hut #2,F&B,Ground Floor,Central Atrium,2058,2027-04-05,19661878.58,8882966.29,9553.88,4316.31,45.18,12.32,31.4,High Churn Risk
+T054,KFC #2,F&B,Ground Floor,North Promenade,1812,2028-12-13,16323806.83,7785616.55,9008.72,4296.7,47.69,11.93,29.9,High Churn Risk
+T028,Manyavar,Fashion,First Floor,East Wing,1483,2027-07-26,45389180.86,6335938.85,30606.33,4272.38,13.96,12.73,13.7,Optimal
+T024,Allen Solly,Fashion,First Floor,Fashion Avenue,1891,2028-01-30,54098212.14,7965828.73,28608.26,4212.5,14.72,11.96,15.1,Optimal
+T036,Starbucks #2,F&B,Third Floor,Food Court & Multiplex,760,2028-02-11,15527642.96,3093571.44,20431.11,4070.49,19.92,12.61,32.4,High Churn Risk
+T059,Pantaloons,Anchor,Ground Floor,Central Atrium,4895,2028-04-28,70084688.09,19896727.52,14317.61,4064.7,28.39,12.66,34.4,High Churn Risk
+T040,Barbeque Nation #2,F&B,Third Floor,Food Court & Multiplex,1146,2028-06-04,15255443.66,4630931.49,13311.91,4040.95,30.36,12.82,35.0,High Churn Risk
+T044,Bodycraft Spa,Services,Ground Floor,Central Atrium,1384,2028-02-06,8940034.83,5502194.09,6459.56,3975.57,61.55,4.26,10.4,High Churn Risk
+T001,Starbucks,F&B,Ground Floor,Central Atrium,2238,2027-08-12,17722106.62,8883736.53,7918.73,3969.5,50.13,11.41,33.8,High Churn Risk
+T033,Pind Balluchi,F&B,First Floor,Fashion Avenue,608,2027-04-18,10975999.15,2410239.93,18052.63,3964.21,21.96,10.82,33.7,High Churn Risk
+T050,Shoppers Stop,Anchor,Ground Floor,North Promenade,4876,2027-12-25,55572942.61,19249909.7,11397.24,3947.89,34.64,12.1,27.9,High Churn Risk
+T051,Burger King #2,F&B,Third Floor,Food Court & Multiplex,1235,2028-11-09,16047856.43,4855448.51,12994.22,3931.54,30.26,12.76,31.8,High Churn Risk
+T076,Reliance Trends,Anchor,Ground Floor,Central Atrium,6923,2027-04-10,60541458.15,27178306.33,8744.97,3925.8,44.89,12.72,32.2,High Churn Risk
+T030,Lifestyle,Anchor,Ground Floor,Central Atrium,5986,2027-06-06,62873338.48,22484229.54,10503.4,3756.14,35.76,11.53,33.2,High Churn Risk
+T004,Third Wave Coffee,F&B,Third Floor,Food Court & Multiplex,1074,2028-04-29,11569099.64,4031535.97,10771.97,3753.76,34.85,10.53,30.0,High Churn Risk
+T025,Chaayos,F&B,Third Floor,Food Court & Multiplex,1704,2027-01-11,15343140.91,6298555.27,9004.19,3696.34,41.05,12.28,33.9,High Churn Risk
+T034,Geetanjali Salon,Services,Ground Floor,Central Atrium,1227,2028-09-25,9228094.24,4529165.65,7520.86,3691.25,49.08,4.22,11.2,High Churn Risk
+T057,Louis Philippe,Fashion,Second Floor,Tech & Lifestyle,1877,2028-01-01,40362660.34,6904035.62,21503.81,3678.23,17.11,12.91,13.5,Optimal
+T022,Vero Moda,Fashion,Second Floor,Tech & Lifestyle,1882,2028-04-09,35976160.92,6856041.66,19115.92,3642.96,19.06,11.71,13.3,High Churn Risk
+T069,Chaayos #2,F&B,Third Floor,Food Court & Multiplex,864,2028-01-28,11876862.51,3085957.0,13746.37,3571.71,25.98,10.69,31.6,High Churn Risk
+T006,Barbeque Nation,F&B,Third Floor,Food Court & Multiplex,1200,2027-09-08,15171628.12,4280930.25,12643.02,3567.44,28.22,12.0,28.7,High Churn Risk
+T079,DryClean Pro,Services,Ground Floor,North Promenade,1533,2027-03-08,8362336.96,5376680.22,5454.88,3507.29,64.3,4.34,12.9,High Churn Risk
+T046,Social Offline #2,F&B,Third Floor,Food Court & Multiplex,1284,2027-11-26,14111270.42,4503253.63,10990.09,3507.21,31.91,11.13,31.9,High Churn Risk
+T043,Chilis #2,F&B,Third Floor,Food Court & Multiplex,1165,2028-11-25,15290943.95,4047235.52,13125.27,3474.02,26.47,12.14,32.6,High Churn Risk
+T017,Pizza Hut,F&B,Third Floor,Food Court & Multiplex,2481,2028-04-14,16617908.64,8504484.69,6698.07,3427.85,51.18,13.13,28.2,High Churn Risk
+T075,Healthians Lab,Services,Ground Floor,North Promenade,2280,2027-08-14,7803107.83,7745946.47,3422.42,3397.34,99.27,4.42,13.0,High Churn Risk
+T039,Haldirams #2,F&B,First Floor,East Wing,883,2028-05-04,8793406.28,2992208.5,9958.56,3388.68,34.03,11.88,30.4,High Churn Risk
+T008,Social Offline,F&B,Third Floor,Food Court & Multiplex,2185,2028-02-01,13991217.83,7385877.43,6403.3,3380.26,52.79,12.12,32.1,High Churn Risk
+T018,Wow Momo,F&B,Third Floor,Food Court & Multiplex,2357,2028-02-20,14045882.93,7798694.63,5959.22,3308.74,55.52,12.31,30.8,High Churn Risk
+T009,Lenskart,Services,First Floor,Fashion Avenue,1329,2027-06-20,15891512.06,4350414.72,11957.5,3273.45,27.38,12.13,13.4,High Churn Risk
+T031,Punjab Grill,F&B,Third Floor,Food Court & Multiplex,1471,2028-04-26,15543086.27,4773846.9,10566.34,3245.31,30.71,12.63,33.8,High Churn Risk
+T019,Baskin Robbins,F&B,Third Floor,Food Court & Multiplex,2462,2028-08-09,13856705.32,7637760.43,5628.23,3102.26,55.12,11.9,33.7,High Churn Risk
+T011,Taco Bell,F&B,First Floor,Fashion Avenue,1391,2027-08-14,12204615.84,4231309.27,8773.99,3041.92,34.67,12.02,35.0,High Churn Risk
+T020,Titan Eye+,Services,First Floor,East Wing,1651,2028-07-18,12913427.36,4994761.64,7821.58,3025.29,38.68,12.21,12.9,High Churn Risk
+T066,Baskin Robbins #2,F&B,Second Floor,Tech & Lifestyle,1262,2027-02-15,7670726.84,3657602.15,6078.23,2898.26,47.68,11.89,27.9,High Churn Risk
+T015,KFC,F&B,Second Floor,Tech & Lifestyle,1404,2028-11-23,7394787.35,4028574.99,5266.94,2869.36,54.48,12.32,28.1,High Churn Risk
+T072,Max Mega,Anchor,First Floor,East Wing,4732,2028-10-28,27769048.96,13148969.96,5868.35,2778.73,47.35,10.89,33.6,High Churn Risk
+T021,Looks Salon,Services,Second Floor,Tech & Lifestyle,1854,2028-01-29,10414124.84,5118943.49,5617.11,2761.03,49.15,12.53,12.7,High Churn Risk
+T042,Kaya Skin Clinic,Services,First Floor,East Wing,1592,2027-06-19,10922806.11,4285128.37,6861.06,2691.66,39.23,11.44,12.9,High Churn Risk
+T061,FixMyPhone,Services,Second Floor,Tech & Lifestyle,2179,2028-02-10,10824164.18,5826753.85,4967.49,2674.05,53.83,12.13,12.8,High Churn Risk
+T064,Forex Express,Services,First Floor,East Wing,2043,2027-10-13,11610274.07,5452720.44,5682.95,2668.98,46.96,12.25,12.9,High Churn Risk
+T058,Westside,Anchor,First Floor,Fashion Avenue,7730,2027-11-30,38057331.06,20167053.24,4923.33,2608.93,52.99,12.14,34.0,High Churn Risk
+T007,Chilis,F&B,First Floor,Fashion Avenue,1990,2028-03-12,11045750.73,5086540.06,5550.63,2556.05,46.05,11.72,32.5,High Churn Risk
+T073,TravelDesk,Services,Second Floor,Tech & Lifestyle,1853,2027-07-02,11650559.65,4612569.58,6287.4,2489.24,39.59,12.43,15.5,High Churn Risk
+T014,Burger King,F&B,Second Floor,Tech & Lifestyle,1651,2027-07-29,7565102.75,4092120.22,4582.13,2478.57,54.09,12.63,30.8,High Churn Risk
+T078,Nandos #2,F&B,Second Floor,Tech & Lifestyle,1624,2027-12-23,7229225.23,3930274.02,4451.49,2420.12,54.37,11.92,29.3,High Churn Risk
+T056,Marks & Spencer,Anchor,First Floor,East Wing,7059,2027-08-01,31306349.9,15991446.0,4434.96,2265.4,51.08,12.06,28.8,High Churn Risk

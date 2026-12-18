@@ -1,0 +1,43 @@
+// 1. Calculated Calendar Table (Modeling -> New Table)
+Calendar = CALENDAR(DATE(2026, 1, 1), DATE(2026, 12, 31))
+
+// 2. Core Executive KPIs (Create inside a dedicated _Measures table)
+Total Rental Yield = 
+SUMX(
+    monthly_performance,
+    (RELATED(tenants[leased_sqft]) * RELATED(tenants[base_rent_per_sqft])) +
+    (monthly_performance[gross_sales_inr] * RELATED(tenants[rev_share_pct]))
+)
+
+Total Gross Sales = SUM(monthly_performance[gross_sales_inr])
+
+Sales Per SqFt = 
+DIVIDE(
+    [Total Gross Sales],
+    SUMX(VALUES(tenants[tenant_id]), CALCULATE(MAX(tenants[leased_sqft]))),
+    0
+)
+
+Rent to Sales Ratio = 
+DIVIDE([Total Rental Yield], [Total Gross Sales], 0)
+
+Footfall Capture Rate = 
+DIVIDE(
+    SUM(monthly_performance[store_entries]),
+    SUM(monthly_performance[zone_footfall]),
+    0
+)
+
+Avg Dwell Time (Mins) = AVERAGE(monthly_performance[avg_dwell_mins])
+
+// 3. What-If Reallocation Simulation Measure
+Projected Portfolio Yield = 
+VAR FlaggedCurrentYield = 
+    CALCULATE(
+        [Total Rental Yield],
+        zones[zone_tier] = "Prime",
+        tenants[category] IN {"Services", "Electronics"}
+    )
+VAR NonFlaggedYield = [Total Rental Yield] - FlaggedCurrentYield
+RETURN
+NonFlaggedYield + (FlaggedCurrentYield * (1 + 'Reallocation Uplift %'[Reallocation Uplift % Value]))
